@@ -1,57 +1,54 @@
-**This** is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Fireblocks dApp
+
+A standalone [Vite](https://vite.dev/) + React app embedding the Yield.xyz widget.
 
 ## Getting Started
 
-### Installation
+### Prerequisites
 
-Use correct node version
+Tooling is managed with [mise](https://mise.jdx.dev/). Install the pinned Node and pnpm versions:
 
 ```bash
-nvm use
+mise install
 ```
 
-Install dependencies
+### Installation
 
 ```bash
-npm install
-# or
-yarn install
-# or
 pnpm install
+```
+
+Copy the example env file and set your API key:
+
+```bash
+cp .env.example .env
 ```
 
 ### Run development app
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
 pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3002](http://localhost:3002) with your browser to see the result.
 
 ### Run production app
 
-Create production build
+Create a production build:
 
 ```bash
-npm run build
-# or
-yarn build
-# or
 pnpm build
 ```
 
-Start the app
+Preview the build:
 
 ```bash
-npm run start
-# or
-yarn start
-# or
 pnpm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Linting
+
+```bash
+pnpm lint        # biome check + tsc
+pnpm format      # biome check --write
+```
