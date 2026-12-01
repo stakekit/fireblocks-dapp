@@ -7,6 +7,10 @@ globalStyle("html, body", {
 	margin: 0,
 });
 
+globalStyle("html, body, #app", {
+	height: "100%",
+});
+
 globalStyle("body", {
 	fontFamily: vars.fonts.body,
 	background: vars.color.bodyBackground,

@@ -1,5 +1,3 @@
-"use client";
-
 import "@stakekit/widget/style.css";
 import {
 	createWallet,
@@ -57,7 +55,7 @@ export const Widget = () => {
 										...createWallet({
 											id: "fireblocks",
 											iconBackground: "#FFF",
-											iconUrl: firebaseLogo.src,
+											iconUrl: firebaseLogo,
 											name: "Fireblocks",
 											downloadUrls: {
 												ios: "https://apps.apple.com/us/app/fireblocks/id1439296596",
